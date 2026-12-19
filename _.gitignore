@@ -1,0 +1,17 @@
+# Godot 4
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.zip
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
